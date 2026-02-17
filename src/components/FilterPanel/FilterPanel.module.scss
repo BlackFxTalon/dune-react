@@ -1,0 +1,80 @@
+﻿@use '@/styles/variables' as *;
+
+.panel {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  background: rgba(42, 29, 10, 0.9);
+
+  @media (max-width: 991px) {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(88vw, 360px);
+    z-index: 130;
+    overflow-y: auto;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    border-radius: 0;
+  }
+}
+
+.open {
+  @media (max-width: 991px) {
+    transform: translateX(0);
+  }
+}
+
+.block {
+  display: grid;
+  gap: 0.6rem;
+
+  h3 {
+    margin: 0;
+    color: $color-primary;
+    font-family: $font-heading;
+    font-size: 1rem;
+  }
+}
+
+.tags,
+.sorts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tag,
+.tagActive,
+.reset {
+  border: 1px solid $color-border;
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  background: rgba(26, 18, 6, 0.8);
+  color: $color-text-secondary;
+}
+
+.tagActive {
+  border-color: $color-primary;
+  color: $color-primary;
+}
+
+.checks {
+  display: grid;
+  gap: 0.35rem;
+
+  label {
+    display: flex;
+    gap: 0.45rem;
+    align-items: center;
+    color: $color-text-secondary;
+  }
+}
+
+.reset {
+  justify-self: start;
+  color: $color-primary;
+}

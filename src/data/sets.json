@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Дюна Империя",
+    "nameEn": "Dune Imperium",
+    "description": "Базовый сет с фундаментальными механиками контроля, конфликтов и колодостроения.",
+    "releaseYear": 2020,
+    "coverImageUrl": "https://placehold.co/320x460/2a1d0a/f4cf8b?text=Base",
+    "leaderImageUrl": "https://placehold.co/380x460/2a1d0a/f4cf8b?text=Leader+Base",
+    "isOfficial": true
+  },
+  {
+    "id": 2,
+    "name": "Расцвет Иксианцев",
+    "nameEn": "Rise of Ix",
+    "description": "Добавляет технологии, новые локации и расширяет варианты победных стратегий.",
+    "releaseYear": 2021,
+    "coverImageUrl": "https://placehold.co/320x460/2a1d0a/f4cf8b?text=Ix",
+    "leaderImageUrl": "https://placehold.co/380x460/2a1d0a/f4cf8b?text=Leader+Ix",
+    "isOfficial": true
+  },
+  {
+    "id": 3,
+    "name": "Бессмертие",
+    "nameEn": "Immortality",
+    "description": "Фокус на треке Тлейлаксу, генетических улучшениях и развитии движка.",
+    "releaseYear": 2022,
+    "coverImageUrl": "https://placehold.co/320x460/2a1d0a/f4cf8b?text=Immortality",
+    "leaderImageUrl": "https://placehold.co/380x460/2a1d0a/f4cf8b?text=Leader+Imm",
+    "isOfficial": true
+  },
+  {
+    "id": 4,
+    "name": "Восстание",
+    "nameEn": "Uprising",
+    "description": "Новая версия дуэльного давления и динамики конфликтов.",
+    "releaseYear": 2023,
+    "coverImageUrl": "https://placehold.co/320x460/2a1d0a/f4cf8b?text=Uprising",
+    "leaderImageUrl": "https://placehold.co/380x460/2a1d0a/f4cf8b?text=Leader+U",
+    "isOfficial": true
+  },
+  {
+    "id": 5,
+    "name": "Кровные узы",
+    "nameEn": "Bloodlines",
+    "description": "Расширяет дипломатический слой и взаимодействие фракций.",
+    "releaseYear": 2024,
+    "coverImageUrl": "https://placehold.co/320x460/2a1d0a/f4cf8b?text=Bloodlines",
+    "leaderImageUrl": "https://placehold.co/380x460/2a1d0a/f4cf8b?text=Leader+B",
+    "isOfficial": true
+  },
+  {
+    "id": 6,
+    "name": "Эхо Арракиса",
+    "nameEn": "Echoes of Arrakis",
+    "description": "Фанатский сет с фокусом на риск/награду через песчаные бури.",
+    "releaseYear": 2025,
+    "coverImageUrl": "https://placehold.co/320x460/2a1d0a/f4cf8b?text=Echoes",
+    "leaderImageUrl": "https://placehold.co/380x460/2a1d0a/f4cf8b?text=Leader+E",
+    "isOfficial": false
+  },
+  {
+    "id": 7,
+    "name": "Тени Ландсраада",
+    "nameEn": "Landsraad Shadows",
+    "description": "Фанатский сет, усиливающий интриги и шпионские комбинации.",
+    "releaseYear": 2025,
+    "coverImageUrl": "https://placehold.co/320x460/2a1d0a/f4cf8b?text=Shadows",
+    "leaderImageUrl": "https://placehold.co/380x460/2a1d0a/f4cf8b?text=Leader+S",
+    "isOfficial": false
+  }
+]

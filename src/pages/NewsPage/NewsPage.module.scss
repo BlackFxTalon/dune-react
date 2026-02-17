@@ -1,0 +1,40 @@
+﻿@use '@/styles/variables' as *;
+
+.page {
+  padding-bottom: 3rem;
+}
+
+.filters,
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  button {
+    border: 1px solid $color-border;
+    border-radius: 999px;
+    background: rgba(51, 35, 6, 0.8);
+    color: $color-text-secondary;
+    padding: 0.35rem 0.7rem;
+  }
+}
+
+.active,
+.activePage {
+  border-color: $color-primary !important;
+  color: $color-primary !important;
+}
+
+.grid {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.pagination {
+  margin-top: 1rem;
+}

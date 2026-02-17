@@ -1,0 +1,37 @@
+﻿@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.page {
+  min-height: 70vh;
+  display: grid;
+  place-items: center;
+  padding-bottom: 3rem;
+}
+
+.card {
+  width: min(720px, 100%);
+  padding: 1rem;
+  text-align: center;
+
+  img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid $color-border;
+  }
+
+  h1 {
+    font-family: $font-heading;
+    color: $color-primary;
+    margin: 1rem 0;
+    font-size: 1.7rem;
+  }
+}
+
+.link {
+  display: inline-flex;
+  border: 1px solid $color-primary;
+  color: $color-primary;
+  border-radius: 999px;
+  padding: 0.45rem 0.95rem;
+  @include bordered-link-hover;
+}

@@ -1,0 +1,94 @@
+﻿@use '@/styles/variables' as *;
+
+.page {
+  padding-bottom: 3rem;
+}
+
+.topPanel {
+  display: flex;
+  gap: 0.7rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.setThumb,
+.activeSet {
+  min-width: 110px;
+  border: 1px solid $color-border;
+  border-radius: 10px;
+  background: rgba(42, 29, 10, 0.85);
+  color: $color-text-primary;
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.45rem;
+
+  img {
+    border-radius: 8px;
+    width: 100%;
+    aspect-ratio: 105 / 153;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  &:hover img {
+    transform: scale(1.06);
+  }
+}
+
+.activeSet {
+  border-color: $color-primary;
+}
+
+.details {
+  margin-top: 1.2rem;
+  display: grid;
+  gap: 1rem;
+
+  @media (min-width: 992px) {
+    grid-template-columns: 320px 1fr;
+  }
+}
+
+.left {
+  padding: 1rem;
+
+  img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 0.8rem;
+  }
+
+  h2 {
+    margin: 0 0 0.5rem;
+    font-family: $font-heading;
+  }
+
+  p {
+    margin: 0.4rem 0;
+    color: $color-text-secondary;
+  }
+}
+
+.cardsGrid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.card {
+  border: 1px solid $color-border;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #241706;
+  animation: cardSpread 0.38s ease both;
+
+  img {
+    width: 100%;
+    aspect-ratio: 216 / 300;
+    object-fit: cover;
+  }
+}

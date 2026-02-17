@@ -1,0 +1,70 @@
+﻿@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.footer {
+  margin-top: 3rem;
+  border-top: 1px solid $color-border;
+  background: linear-gradient(180deg, #2a1d0a 0%, #1a1206 100%);
+}
+
+.inner {
+  padding: 2.5rem 0;
+  display: grid;
+  gap: 1.5rem;
+
+  @media (min-width: 992px) {
+    grid-template-columns: 1.4fr 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.logo {
+  margin: 0;
+  font-family: $font-accent;
+  color: $color-primary;
+}
+
+.description,
+.copy,
+.disclaimer {
+  color: $color-text-secondary;
+  margin: 0.7rem 0 0;
+}
+
+.links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+
+  a {
+    color: $color-text-primary;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+}
+
+.socials {
+  display: flex;
+  gap: 0.75rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.7rem;
+    border: 1px solid $color-border;
+    border-radius: 999px;
+    color: $color-primary;
+    font-size: 0.9rem;
+    @include bordered-link-hover;
+
+    svg {
+      flex: 0 0 auto;
+    }
+  }
+}

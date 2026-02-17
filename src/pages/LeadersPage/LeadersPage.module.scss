@@ -1,0 +1,71 @@
+﻿@use '@/styles/variables' as *;
+
+.page {
+  padding-bottom: 3rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+
+  button {
+    border: 1px solid $color-border;
+    border-radius: 999px;
+    background: rgba(51, 35, 6, 0.78);
+    color: $color-text-secondary;
+    padding: 0.35rem 0.75rem;
+  }
+}
+
+.active {
+  border-color: $color-primary !important;
+  color: $color-primary !important;
+}
+
+.grid {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.card {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0.8rem;
+  animation: fadeInUp 0.45s ease both;
+
+  img {
+    width: 100%;
+    border-radius: 10px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 1.12rem;
+  }
+}
+
+.faction {
+  margin: 0;
+  color: $color-primary;
+}
+
+.more {
+  border: 1px solid $color-border;
+  border-radius: 999px;
+  background: transparent;
+  color: $color-primary;
+  padding: 0.35rem 0.7rem;
+}

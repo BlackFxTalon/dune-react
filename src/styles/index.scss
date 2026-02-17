@@ -1,0 +1,102 @@
+﻿@use './variables' as *;
+@use './animations';
+
+:root {
+  color-scheme: dark;
+  interpolate-size: allow-keywords;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #2a1d0a 0%, #1a1206 60%);
+  color: $color-text-primary;
+  font-family: $font-body;
+  line-height: 1.45;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid $color-primary;
+  outline-offset: 2px;
+}
+
+.container {
+  width: min(1280px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.page-enter {
+  animation: fadeIn 0.3s ease;
+}
+
+.section-title {
+  font-family: $font-heading;
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  margin: 0 0 1rem;
+  color: $color-text-accent;
+}
+
+.surface {
+  background: linear-gradient(160deg, rgba(51, 35, 6, 0.95) 0%, rgba(26, 18, 6, 0.95) 100%);
+  border: 1px solid $color-border;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px $color-shadow;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 1000;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  background: $color-primary;
+  color: #1a1206;
+  font-weight: 700;
+
+  &:focus-visible {
+    top: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

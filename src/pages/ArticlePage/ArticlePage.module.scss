@@ -1,0 +1,62 @@
+﻿@use '@/styles/variables' as *;
+
+.page {
+  padding-bottom: 3rem;
+}
+
+.banner {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid $color-border;
+  margin-bottom: 1rem;
+}
+
+.meta {
+  margin: -0.2rem 0 1rem;
+  color: $color-text-secondary;
+}
+
+.content {
+  h2 {
+    font-family: $font-heading;
+    color: $color-primary;
+    margin-top: 1.2rem;
+  }
+
+  p,
+  li {
+    color: $color-text-primary;
+  }
+}
+
+.relatedTitle {
+  margin-top: 2rem;
+  font-family: $font-heading;
+  color: $color-primary;
+}
+
+.relatedGrid {
+  display: grid;
+  gap: 0.8rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.relatedCard {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.7rem;
+
+  img {
+    width: 100%;
+    border-radius: 8px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  span {
+    color: $color-text-primary;
+  }
+}

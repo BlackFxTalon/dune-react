@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Император",
+    "nameEn": "Emperor",
+    "color": "white",
+    "iconUrl": "https://placehold.co/72x72/c41e3a/f8e9cc?text=E",
+    "description": "Контроль экономики Соляриев и сильный mid-game за счёт влияния."
+  },
+  {
+    "id": 2,
+    "name": "Гильдия Космогации",
+    "nameEn": "Spacing Guild",
+    "color": "#c41e3a",
+    "iconUrl": "https://placehold.co/72x72/4a90d9/f8e9cc?text=G",
+    "description": "Манипуляция перемещением и темпом за счёт оптимизации действий."
+  },
+  {
+    "id": 3,
+    "name": "Бене Гессерит",
+    "nameEn": "Bene Gesserit",
+    "color": "#7b5ea7",
+    "iconUrl": "https://placehold.co/72x72/7b5ea7/f8e9cc?text=B",
+    "description": "Тонкий контроль, интриги и точечные тактические развороты."
+  },
+  {
+    "id": 4,
+    "name": "Фримены",
+    "nameEn": "Fremen",
+    "color": "#4a90d9",
+    "iconUrl": "https://placehold.co/72x72/d4a847/1a1206?text=F",
+    "description": "Пряность, давление в конфликтах и сильная пустынная синергия."
+  }
+]

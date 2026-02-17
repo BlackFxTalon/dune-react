@@ -1,0 +1,5694 @@
+[
+  {
+    "id": 1,
+    "name": "Пряность должна поступать",
+    "nameEn": "Пряность должна поступать",
+    "cost": 9,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/12/Без-имени-1.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 2,
+    "name": "Очистить путь",
+    "nameEn": "Очистить путь",
+    "cost": 4,
+    "set": "Нити судьбы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Очистить-путь.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 3,
+    "name": "Урошнор",
+    "nameEn": "Урошнор",
+    "cost": 3,
+    "set": "Нити судьбы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Урошнор.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 4,
+    "name": "Тайная власть",
+    "nameEn": "Тайная власть",
+    "cost": 4,
+    "set": "Нити судьбы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Тайная-власть.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 5,
+    "name": "Серые схемы",
+    "nameEn": "Серые схемы",
+    "cost": 1,
+    "set": "Нити судьбы",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Серые-схемы.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 6,
+    "name": "Мы не надеемся, мы планируем",
+    "nameEn": "Мы не надеемся, мы планируем",
+    "cost": 8,
+    "set": "Нити судьбы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Ландсраад",
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Мы-не-надеемся-мы-планируем.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 7,
+    "name": "Мерзость",
+    "nameEn": "Мерзость",
+    "cost": 6,
+    "set": "Нити судьбы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Фримены",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Мерзость.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 8,
+    "name": "Игра мышцами",
+    "nameEn": "Игра мышцами",
+    "cost": 5,
+    "set": "Нити судьбы",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Игра-мышцами.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 9,
+    "name": "Зов с другой планеты",
+    "nameEn": "Зов с другой планеты",
+    "cost": 2,
+    "set": "Нити судьбы",
+    "factions": [],
+    "cells": [
+      "Ландсраад",
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Зов-с-другой-планеты.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 10,
+    "name": "Доброжелательный контрабандист",
+    "nameEn": "Доброжелательный контрабандист",
+    "cost": 2,
+    "set": "Нити судьбы",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Доброжелательный-контрабандист.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 11,
+    "name": "Фрименская логистика",
+    "nameEn": "Фрименская логистика",
+    "cost": 3,
+    "set": "Нити судьбы",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Фрименская-логистика.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 12,
+    "name": "Испытание Гом джаббаром",
+    "nameEn": "Испытание Гом джаббаром",
+    "cost": 6,
+    "set": "Нити судьбы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Испытание-Гом-джаббаром.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 13,
+    "name": "Расставить приоритеты",
+    "nameEn": "Расставить приоритеты",
+    "cost": 3,
+    "set": "Нити судьбы",
+    "factions": [],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Расставить-приоритеты.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 14,
+    "name": "Благородное решение",
+    "nameEn": "Благородное решение",
+    "cost": 4,
+    "set": "Нити судьбы",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Благородное-решение.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 15,
+    "name": "Биржевые манипуляции",
+    "nameEn": "Биржевые манипуляции",
+    "cost": 4,
+    "set": "Нити судьбы",
+    "factions": [
+      "Гильдия Космогации",
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Биржевые-манипуляции.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 16,
+    "name": "Алия предрождённая",
+    "nameEn": "Алия предрождённая",
+    "cost": 7,
+    "set": "Нити судьбы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Алия-предрождённая.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 17,
+    "name": "Артерии Известной Вселенной",
+    "nameEn": "Артерии Известной Вселенной",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Артерии-Известной-Вселенной.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 18,
+    "name": "Без преград",
+    "nameEn": "Без преград",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Без-преград.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 19,
+    "name": "Воля Императора",
+    "nameEn": "Воля Императора",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Воля-Императора.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 20,
+    "name": "Закрепление доминанты",
+    "nameEn": "Закрепление доминанты",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Закрепление-доминанты.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 21,
+    "name": "Непредсказуемость пустыни",
+    "nameEn": "Непредсказуемость пустыни",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Непредсказуемость-пустыни.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 22,
+    "name": "Объединить малые дома",
+    "nameEn": "Объединить малые дома",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Объединить-малые-дома_.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 23,
+    "name": "Поддержка иксианцев",
+    "nameEn": "Поддержка иксианцев",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Поддержка-иксианцев.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 24,
+    "name": "Порочная связь",
+    "nameEn": "Порочная связь",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Порочная-связь.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 25,
+    "name": "Проверенные методы",
+    "nameEn": "Проверенные методы",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Проверенные-методы.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 26,
+    "name": "Промышленность КООАМ",
+    "nameEn": "Промышленность КООАМ",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Промышленность-КООАМ.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 27,
+    "name": "Политическое доминирование",
+    "nameEn": "Политическое доминирование",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Политическое-доминирование.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 28,
+    "name": "Секреты внутри секретов",
+    "nameEn": "Секреты внутри секретов",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Секреты-внутри-секретов.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 29,
+    "name": "Уничтожить крыс!",
+    "nameEn": "Уничтожить крыс!",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Уничтожить-крыс.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 30,
+    "name": "Фрименское сотрудничество",
+    "nameEn": "Фрименское сотрудничество",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Фрименское-сотрудничество.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 31,
+    "name": "Хозяева Дюны",
+    "nameEn": "Хозяева Дюны",
+    "cost": 5,
+    "set": "Планы",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/11/Хозяева-Дюны.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 32,
+    "name": "Вещатель",
+    "nameEn": "Вещатель",
+    "cost": 8,
+    "set": "Ордосы",
+    "factions": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/07/Вещатель.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 33,
+    "name": "Милосердие",
+    "nameEn": "Милосердие",
+    "cost": 3,
+    "set": "Шехили",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Милосердие.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 34,
+    "name": "Коллаборация",
+    "nameEn": "Коллаборация",
+    "cost": 7,
+    "set": "Шехили",
+    "factions": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Коллаборация.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 35,
+    "name": "Дивиденды",
+    "nameEn": "Дивиденды",
+    "cost": 5,
+    "set": "Шехили",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Дивиденды.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 36,
+    "name": "Гуманитарная помощь",
+    "nameEn": "Гуманитарная помощь",
+    "cost": 2,
+    "set": "Шехили",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/ГУманитарная-помощь.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 37,
+    "name": "Безграничная логистика",
+    "nameEn": "Безграничная логистика",
+    "cost": 2,
+    "set": "Шехили",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [],
+    "properties": [
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Безграничная-логистика.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 38,
+    "name": "Расточительность",
+    "nameEn": "Расточительность",
+    "cost": 3,
+    "set": "Шехили",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Расточительность.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 39,
+    "name": "Райский сад",
+    "nameEn": "Райский сад",
+    "cost": 3,
+    "set": "Шехили",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Райский-сад.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 40,
+    "name": "Из грязи в князи",
+    "nameEn": "Из грязи в князи",
+    "cost": 1,
+    "set": "Шехили",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Из-грязи-в-князи.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 41,
+    "name": "Взрастить надежду",
+    "nameEn": "Взрастить надежду",
+    "cost": 5,
+    "set": "Шехили",
+    "factions": [],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Взрастить-надежду.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 42,
+    "name": "Лисан Аль-Гаиб?",
+    "nameEn": "Лисан Аль-Гаиб?",
+    "cost": 2,
+    "set": "Шехили",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Лисан-Аль-гаиб.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 43,
+    "name": "Несгибаемая воля",
+    "nameEn": "Несгибаемая воля",
+    "cost": 1,
+    "set": "Шехили",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Несгибаемая-воля.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 44,
+    "name": "Обучение сестёр",
+    "nameEn": "Обучение сестёр",
+    "cost": 5,
+    "set": "Шехили",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Обучение-сестёр.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 45,
+    "name": "Рисса, сестра ордена",
+    "nameEn": "Рисса, сестра ордена",
+    "cost": 4,
+    "set": "Шехили",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Рисса-сестра-ордена_.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 46,
+    "name": "Заразные предрассудки",
+    "nameEn": "Заразные предрассудки",
+    "cost": 2,
+    "set": "Шехили",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Заразные-предрассудки.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 47,
+    "name": "Архив кровных уз",
+    "nameEn": "Архив кровных уз",
+    "cost": 2,
+    "set": "Шехили",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/05/Архив-кровных-уз.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 48,
+    "name": "Агрессивная вербовка",
+    "nameEn": "Агрессивная вербовка",
+    "cost": 5,
+    "set": "Тени Карфага",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Населённый пункт",
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Агресивная-вербовка.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 49,
+    "name": "Обличение",
+    "nameEn": "Обличение",
+    "cost": 3,
+    "set": "Тени Карфага",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Обличение.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 50,
+    "name": "Разведштаб Гильдии",
+    "nameEn": "Разведштаб Гильдии",
+    "cost": 6,
+    "set": "Тени Карфага",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Разведштаб-Гильдии_.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 51,
+    "name": "Конус тишины",
+    "nameEn": "Конус тишины",
+    "cost": 7,
+    "set": "Тени Карфага",
+    "factions": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Конус-тишины_.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 52,
+    "name": "Ненадёжный информатор",
+    "nameEn": "Ненадёжный информатор",
+    "cost": 2,
+    "set": "Тени Карфага",
+    "factions": [],
+    "cells": [
+      "Ландсраад",
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Ненадёжный-информатор.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 53,
+    "name": "Саботаж",
+    "nameEn": "Саботаж",
+    "cost": 4,
+    "set": "Тени Карфага",
+    "factions": [],
+    "cells": [],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Саботаж.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 54,
+    "name": "Эффект неожиданностии",
+    "nameEn": "Эффект неожиданностии",
+    "cost": 3,
+    "set": "Тени Карфага",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Эффект-неожиданностии.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 55,
+    "name": "Покровительство",
+    "nameEn": "Покровительство",
+    "cost": 4,
+    "set": "Тени Карфага",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Покровительство.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 56,
+    "name": "Светская беседа",
+    "nameEn": "Светская беседа",
+    "cost": 1,
+    "set": "Тени Карфага",
+    "factions": [],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Светская-беседа_.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 57,
+    "name": "Соблазнение",
+    "nameEn": "Соблазнение",
+    "cost": 6,
+    "set": "Тени Карфага",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Соблазнение.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 58,
+    "name": "Доносчик",
+    "nameEn": "Доносчик",
+    "cost": 3,
+    "set": "Тени Карфага",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Другое"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Доносчик.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 59,
+    "name": "Ложный след",
+    "nameEn": "Ложный след",
+    "cost": 3,
+    "set": "Тени Карфага",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад",
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Ложный-след.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 60,
+    "name": "Захват в плен",
+    "nameEn": "Захват в плен",
+    "cost": 6,
+    "set": "Тени Карфага",
+    "factions": [],
+    "cells": [
+      "Другое"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Захват-в-плен.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 61,
+    "name": "Разведка боем",
+    "nameEn": "Разведка боем",
+    "cost": 4,
+    "set": "Тени Карфага",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Разведка-боем.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 62,
+    "name": "По пятам",
+    "nameEn": "По пятам",
+    "cost": 4,
+    "set": "Тени Карфага",
+    "factions": [],
+    "cells": [
+      "Другое"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/По-пятам.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 63,
+    "name": "Сбор данных",
+    "nameEn": "Сбор данных",
+    "cost": 2,
+    "set": "Тени Карфага",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/04/Сбор-данных.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 64,
+    "name": "Неожиданный манёвр",
+    "nameEn": "Неожиданный манёвр",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/IMG_20250321_091559_495.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 65,
+    "name": "Иксианский посол",
+    "nameEn": "Иксианский посол",
+    "cost": 4,
+    "set": "Кровные узы",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Иксианский-посол.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 66,
+    "name": "Поставки КООАМ",
+    "nameEn": "Поставки КООАМ",
+    "cost": 6,
+    "set": "Кровные узы",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Поставки-КООАМ.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 67,
+    "name": "Продажный чиновник",
+    "nameEn": "Продажный чиновник",
+    "cost": 4,
+    "set": "Кровные узы",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Ландсраад",
+      "Шпион"
+    ],
+    "properties": [
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Продажный-чиновник.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 68,
+    "name": "Логистика поставок",
+    "nameEn": "Логистика поставок",
+    "cost": 2,
+    "set": "Кровные узы",
+    "factions": [],
+    "cells": [
+      "Другое"
+    ],
+    "properties": [
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Логистика-поставок.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 69,
+    "name": "Возможное будущее",
+    "nameEn": "Возможное будущее",
+    "cost": 8,
+    "set": "Кровные узы",
+    "factions": [
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Возможное-будущее.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 70,
+    "name": "Троннный корабль",
+    "nameEn": "Троннный корабль",
+    "cost": 7,
+    "set": "Кровные узы",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Троннный-корабль.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 71,
+    "name": "Указание пути",
+    "nameEn": "Указание пути",
+    "cost": 6,
+    "set": "Кровные узы",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [
+      "Приказ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Указание-пути.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 72,
+    "name": "Торговые связи",
+    "nameEn": "Торговые связи",
+    "cost": 5,
+    "set": "Кровные узы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Населённый пункт",
+      "Пустыня",
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке",
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Торговые-связи.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 73,
+    "name": "Подавление мятежа",
+    "nameEn": "Подавление мятежа",
+    "cost": 5,
+    "set": "Кровные узы",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Подавление-мятежа.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 74,
+    "name": "Священная война",
+    "nameEn": "Священная война",
+    "cost": 5,
+    "set": "Кровные узы",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Священная-война.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 75,
+    "name": "Южные верования",
+    "nameEn": "Южные верования",
+    "cost": 5,
+    "set": "Кровные узы",
+    "factions": [
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Приказ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Южные-верования.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 76,
+    "name": "Боевое имя фрименов",
+    "nameEn": "Боевое имя фрименов",
+    "cost": 4,
+    "set": "Кровные узы",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Боевое-имя-фрименов.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 77,
+    "name": "Знамя сардаукаров",
+    "nameEn": "Знамя сардаукаров",
+    "cost": 4,
+    "set": "Кровные узы",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Знамя-сардаукаров.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 78,
+    "name": "Тайный совет",
+    "nameEn": "Тайный совет",
+    "cost": 4,
+    "set": "Кровные узы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [
+      "Приказ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Тайный-совет.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 79,
+    "name": "Элитные войска",
+    "nameEn": "Элитные войска",
+    "cost": 3,
+    "set": "Кровные узы",
+    "factions": [
+      "Император",
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Элитные-войска.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 80,
+    "name": "Тренировка разведчиков",
+    "nameEn": "Тренировка разведчиков",
+    "cost": 3,
+    "set": "Кровные узы",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке",
+      "Приказ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Тренировка-разведчиков.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 81,
+    "name": "Литания против страха",
+    "nameEn": "Литания против страха",
+    "cost": 3,
+    "set": "Кровные узы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Литания-против-страха.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 82,
+    "name": "Свой человек",
+    "nameEn": "Свой человек",
+    "cost": 3,
+    "set": "Кровные узы",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Свой-человек.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 83,
+    "name": "Песчаная походка",
+    "nameEn": "Песчаная походка",
+    "cost": 1,
+    "set": "Кровные узы",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Песчаная-походка.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 84,
+    "name": "Подрывная тактика",
+    "nameEn": "Подрывная тактика",
+    "cost": 2,
+    "set": "Кровные узы",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Подрывная-тактика.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 85,
+    "name": "Искусственное чудо",
+    "nameEn": "Искусственное чудо",
+    "cost": 3,
+    "set": "Кровные узы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Фримены",
+      "Пустыня"
+    ],
+    "properties": [
+      "Приказ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Искусственное-чудо.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 86,
+    "name": "Центр управления",
+    "nameEn": "Центр управления",
+    "cost": 3,
+    "set": "Кровные узы",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Центр-управления.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 87,
+    "name": "Срочное донесение",
+    "nameEn": "Срочное донесение",
+    "cost": 2,
+    "set": "Кровные узы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Срочное-донесение.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 88,
+    "name": "Я верю",
+    "nameEn": "Я верю",
+    "cost": 3,
+    "set": "Кровные узы",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Приказ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Я-верю.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 89,
+    "name": "Истребление союзников",
+    "nameEn": "Истребление союзников",
+    "cost": 2,
+    "set": "Кровные узы",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Истребление-союзников.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 90,
+    "name": "Напыщенность",
+    "nameEn": "Напыщенность",
+    "cost": 3,
+    "set": "Кровные узы",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Приказ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Напыщенность.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 91,
+    "name": "Трофеи «Зверя»",
+    "nameEn": "Трофеи «Зверя»",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/03/Трофеи-зверя-1.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 92,
+    "name": "Армия Гхол",
+    "nameEn": "Армия Гхол",
+    "cost": 7,
+    "set": "Ордосы",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Армия-Гхол.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 93,
+    "name": "Девиатор",
+    "nameEn": "Девиатор",
+    "cost": 6,
+    "set": "Ордосы",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Девиатор.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 94,
+    "name": "Инженер Ордосов",
+    "nameEn": "Инженер Ордосов",
+    "cost": 3,
+    "set": "Ордосы",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Инженер-Ордосов.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 95,
+    "name": "Лазерный танк",
+    "nameEn": "Лазерный танк",
+    "cost": 5,
+    "set": "Ордосы",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Лазерный-танк.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 96,
+    "name": "Наёмник Ордосов",
+    "nameEn": "Наёмник Ордосов",
+    "cost": 2,
+    "set": "Ордосы",
+    "factions": [],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Наёмник-Ордосов.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 97,
+    "name": "Неожиданный союз",
+    "nameEn": "Неожиданный союз",
+    "cost": 3,
+    "set": "Ордосы",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Неожиданный-союз.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 98,
+    "name": "Орнитоптер Ордосов",
+    "nameEn": "Орнитоптер Ордосов",
+    "cost": 4,
+    "set": "Ордосы",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Орнитоптер-Ордосов.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 99,
+    "name": "Саботёр",
+    "nameEn": "Саботёр",
+    "cost": 1,
+    "set": "Ордосы",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Саботёр.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 100,
+    "name": "Сборщик Ордосов",
+    "nameEn": "Сборщик Ордосов",
+    "cost": 1,
+    "set": "Ордосы",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Сборщик-Ордосов.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 101,
+    "name": "Сестра змей",
+    "nameEn": "Сестра змей",
+    "cost": 3,
+    "set": "Ордосы",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Сестра-змей.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 102,
+    "name": "Спящий агент",
+    "nameEn": "Спящий агент",
+    "cost": 1,
+    "set": "Ордосы",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Спящий-агент.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 103,
+    "name": "Тайная операция",
+    "nameEn": "Тайная операция",
+    "cost": 8,
+    "set": "Ордосы",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Пустыня"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Тайная-операция-1.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 104,
+    "name": "Трайк",
+    "nameEn": "Трайк",
+    "cost": 2,
+    "set": "Ордосы",
+    "factions": [],
+    "cells": [
+      "Другое"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Трайк.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 105,
+    "name": "Химическая атака",
+    "nameEn": "Химическая атака",
+    "cost": 4,
+    "set": "Ордосы",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Химическая-атака.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 106,
+    "name": "Имперский орнитоптер",
+    "nameEn": "Имперский орнитоптер",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Имперский-орнитоптер.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 107,
+    "name": "Важные поставки",
+    "nameEn": "Важные поставки",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Важные-поставки.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 108,
+    "name": "Мощь Коррино",
+    "nameEn": "Мощь Коррино",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Мощь-Коррино.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 109,
+    "name": "Требование результата",
+    "nameEn": "Требование результата",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Требование-результата.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 110,
+    "name": "Имперский шатёр",
+    "nameEn": "Имперский шатёр",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Имперский-шатёр.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 111,
+    "name": "Разрушительный налёт",
+    "nameEn": "Разрушительный налёт",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Разрушительный-налёт.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 112,
+    "name": "Требование внимания",
+    "nameEn": "Требование внимания",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Требование-внимания.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 113,
+    "name": "Ограниченный доступ в Ландсраад (2)",
+    "nameEn": "Ограниченный доступ в Ландсраад (2)",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Ограниченный-доступ-в-Ландсраад-2.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 114,
+    "name": "Усул",
+    "nameEn": "Усул",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Усул.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 115,
+    "name": "Ограниченный доступ в Ландсраад",
+    "nameEn": "Ограниченный доступ в Ландсраад",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Ограниченный-доступ-в-Ландсраад.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 116,
+    "name": "Требование уважения",
+    "nameEn": "Требование уважения",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Требование-уважения.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 117,
+    "name": "Угроза добычи пряности",
+    "nameEn": "Угроза добычи пряности",
+    "cost": 0,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Командная"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Угроза-добычи-пряности.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 118,
+    "name": "Гипноз истины",
+    "nameEn": "Гипноз истины",
+    "cost": 4,
+    "set": "Восстание",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Гипноз-истины.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 119,
+    "name": "Южные старейшины",
+    "nameEn": "Южные старейшины",
+    "cost": 4,
+    "set": "Восстание",
+    "factions": [
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Южные-старейшины.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 120,
+    "name": "Межзвёздная торговля",
+    "nameEn": "Межзвёздная торговля",
+    "cost": 7,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке",
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Межзвёздная-торговля.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 121,
+    "name": "Шаги во тьме",
+    "nameEn": "Шаги во тьме",
+    "cost": 4,
+    "set": "Восстание",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Шаги-во-тьме.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 122,
+    "name": "Координация сардаукар",
+    "nameEn": "Координация сардаукар",
+    "cost": 4,
+    "set": "Восстание",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Координация-сардаукаров.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 123,
+    "name": "Солдат сардаукар",
+    "nameEn": "Солдат сардаукар",
+    "cost": 1,
+    "set": "Восстание",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Солдат-сардаукаров.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 124,
+    "name": "Шпион Гильдии",
+    "nameEn": "Шпион Гильдии",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Шпион-Гильдии.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 125,
+    "name": "Пистолет Маула",
+    "nameEn": "Пистолет Маула",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Пистолет-Маула.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 126,
+    "name": "Соглашение о поставке",
+    "nameEn": "Соглашение о поставке",
+    "cost": 5,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Соглашение-о-поставке.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 127,
+    "name": "Бунтарский поставщик",
+    "nameEn": "Бунтарский поставщик",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Бунтарский-поставщик.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 128,
+    "name": "Паракомпас",
+    "nameEn": "Паракомпас",
+    "cost": 4,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Паракомпас.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 129,
+    "name": "Северный водный мастер",
+    "nameEn": "Северный водный мастер",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Северный-водный-мастер.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 130,
+    "name": "Расчёт власти",
+    "nameEn": "Расчёт власти",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Расчёт-власти.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 131,
+    "name": "Двойной агент",
+    "nameEn": "Двойной агент",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Император",
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Двойной-агент-1.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 132,
+    "name": "Шпионская сеть",
+    "nameEn": "Шпионская сеть",
+    "cost": 2,
+    "set": "Восстание",
+    "factions": [
+      "Император",
+      "Гильдия Космогации"
+    ],
+    "cells": [],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Шпионская-сеть.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 133,
+    "name": "Оперативница Бене Гессерит",
+    "nameEn": "Оперативница Бене Гессерит",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Оперативница-Бене-Гессерит.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 134,
+    "name": "Хранитель подателя",
+    "nameEn": "Хранитель подателя",
+    "cost": 2,
+    "set": "Восстание",
+    "factions": [
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Хранитель-подателя.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 135,
+    "name": "Загадочная женщина",
+    "nameEn": "Загадочная женщина",
+    "cost": 1,
+    "set": "Восстание",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Загадочная-женщина.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 136,
+    "name": "Тайное послание",
+    "nameEn": "Тайное послание",
+    "cost": 2,
+    "set": "Восстание",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Тайное-послание.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 137,
+    "name": "Выживание в пустыне",
+    "nameEn": "Выживание в пустыне",
+    "cost": 2,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Выживание-в-пустыне.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 138,
+    "name": "Федайкин стилтент",
+    "nameEn": "Федайкин стилтент",
+    "cost": 2,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Федайкин-стилтент.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 139,
+    "name": "Свержение",
+    "nameEn": "Свержение",
+    "cost": 8,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Свержение.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 140,
+    "name": "Неизменная преданность",
+    "nameEn": "Неизменная преданность",
+    "cost": 1,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Неизменная-преданность.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 141,
+    "name": "Свернувшееся пространство",
+    "nameEn": "Свернувшееся пространство",
+    "cost": 1,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Свернувшееся-пространство.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 142,
+    "name": "Стилгар, преданный",
+    "nameEn": "Стилгар, преданный",
+    "cost": 6,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Стилгар-преданный.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 143,
+    "name": "Штурман",
+    "nameEn": "Штурман",
+    "cost": 8,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Штурман.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 144,
+    "name": "Город Коринт",
+    "nameEn": "Город Коринт",
+    "cost": 6,
+    "set": "Восстание",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Город-Коринт.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 145,
+    "name": "Центральный офис",
+    "nameEn": "Центральный офис",
+    "cost": 6,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Центральный-офис.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 146,
+    "name": "Чани &#8212; искусный тактик",
+    "nameEn": "Чани &#8212; искусный тактик",
+    "cost": 5,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Чани-искусный-тактик.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 147,
+    "name": "Покровительство Гильдии",
+    "nameEn": "Покровительство Гильдии",
+    "cost": 5,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Покровительство-Гильдии.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 148,
+    "name": "Подрывной советник",
+    "nameEn": "Подрывной советник",
+    "cost": 5,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Подрывной-советник.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 149,
+    "name": "В Высшем совете",
+    "nameEn": "В Высшем совете",
+    "cost": 5,
+    "set": "Восстание",
+    "factions": [
+      "Император",
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Император",
+      "Бене Гессерит"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/В-Высшем-совете.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 150,
+    "name": "Захваченный ментат",
+    "nameEn": "Захваченный ментат",
+    "cost": 5,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Захваченный-ментат.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 151,
+    "name": "Предательский манёвр",
+    "nameEn": "Предательский манёвр",
+    "cost": 5,
+    "set": "Восстание",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Предательский-манёвр.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 152,
+    "name": "Ударный флот",
+    "nameEn": "Ударный флот",
+    "cost": 5,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Ударный-флот.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 153,
+    "name": "Колёса внутри колёс",
+    "nameEn": "Колёса внутри колёс",
+    "cost": 2,
+    "set": "Восстание",
+    "factions": [
+      "Император",
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Колёса-внутри-колёс.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 154,
+    "name": "Цена не имеет значения",
+    "nameEn": "Цена не имеет значения",
+    "cost": 6,
+    "set": "Восстание",
+    "factions": [
+      "Император",
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Император",
+      "Бене Гессерит"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Цена-не-имеет-значения.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 155,
+    "name": "Гавань контрабандистов",
+    "nameEn": "Гавань контрабандистов",
+    "cost": 4,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Гавань-контрабандистов.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 156,
+    "name": "Сила пустыни",
+    "nameEn": "Сила пустыни",
+    "cost": 6,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Сила-пустыни.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 157,
+    "name": "Да здравствуют борцы",
+    "nameEn": "Да здравствуют борцы",
+    "cost": 7,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Да-здравствуют-борцы.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 158,
+    "name": "Пункт экологических испытаний",
+    "nameEn": "Пункт экологических испытаний",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Пункт-экологических-испытаний.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 159,
+    "name": "Тайный агент",
+    "nameEn": "Тайный агент",
+    "cost": 2,
+    "set": "Восстание",
+    "factions": [
+      "Император",
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Тайный-агент.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 160,
+    "name": "Посланник Гильдии",
+    "nameEn": "Посланник Гильдии",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Посланник-Гильдии.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 161,
+    "name": "Лидерство",
+    "nameEn": "Лидерство",
+    "cost": 5,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Лидерство.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 162,
+    "name": "Шишлаки",
+    "nameEn": "Шишлаки",
+    "cost": 4,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Шишлаки.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 163,
+    "name": "Восстание на Арракисе",
+    "nameEn": "Восстание на Арракисе",
+    "cost": 6,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Восстание-на-Арракисе.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 164,
+    "name": "Манок",
+    "nameEn": "Манок",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Манок.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 165,
+    "name": "Контрабандистский комбайн",
+    "nameEn": "Контрабандистский комбайн",
+    "cost": 1,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Контрабандистский-комбайн.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 166,
+    "name": "Имперский разведик",
+    "nameEn": "Имперский разведик",
+    "cost": 2,
+    "set": "Восстание",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Имперский-разведик.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 167,
+    "name": "Опасная риторика",
+    "nameEn": "Опасная риторика",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Ландсраад",
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Опасная-риторика.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 168,
+    "name": "Тайная операция",
+    "nameEn": "Тайная операция",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Тайная-операция.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 169,
+    "name": "Публичное зрелище",
+    "nameEn": "Публичное зрелище",
+    "cost": 4,
+    "set": "Восстание",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Публичное-зрелище.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 170,
+    "name": "Надёжный информатор",
+    "nameEn": "Надёжный информатор",
+    "cost": 2,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Надёжный-информатор.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 171,
+    "name": "Грузовой курьер",
+    "nameEn": "Грузовой курьер",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Грузовой-курьер.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 172,
+    "name": "Приоритетные контракты",
+    "nameEn": "Приоритетные контракты",
+    "cost": 6,
+    "set": "Восстание",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "КООАМ"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Приоритетные-контракты.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 173,
+    "name": "Разветвлённый путь",
+    "nameEn": "Разветвлённый путь",
+    "cost": 3,
+    "set": "Восстание",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Разветвлённый-путь.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 174,
+    "name": "Смотритель",
+    "nameEn": "Смотритель",
+    "cost": 4,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Смотритель.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 175,
+    "name": "Агент влияния",
+    "nameEn": "Агент влияния",
+    "cost": 2,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Агент-влияния.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 176,
+    "name": "Марионетка",
+    "nameEn": "Марионетка",
+    "cost": 4,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Бене Гессерит",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Марионетка.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 177,
+    "name": "Инквизитор Тлейлаксу",
+    "nameEn": "Инквизитор Тлейлаксу",
+    "cost": 5,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Инквизитор-Тлейлаксу.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 178,
+    "name": "Хейд",
+    "nameEn": "Хейд",
+    "cost": 4,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Хейд_.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 179,
+    "name": "Близнец",
+    "nameEn": "Близнец",
+    "cost": 3,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Близнец.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 180,
+    "name": "Машейх",
+    "nameEn": "Машейх",
+    "cost": 6,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Машейх_.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 181,
+    "name": "Гхола сардаукар",
+    "nameEn": "Гхола сардаукар",
+    "cost": 1,
+    "set": "Тлейлаксу",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Гхола-сардаукар.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 182,
+    "name": "Магистр лицедел",
+    "nameEn": "Магистр лицедел",
+    "cost": 5,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Другое"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Магистр-лицедел_.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 183,
+    "name": "Аксолотль чаны",
+    "nameEn": "Аксолотль чаны",
+    "cost": 5,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Аксолотль-чаны.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 184,
+    "name": "Подмена",
+    "nameEn": "Подмена",
+    "cost": 4,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Ландсраад",
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Подмена.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 185,
+    "name": "Скайтейл",
+    "nameEn": "Скайтейл",
+    "cost": 5,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад",
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Скайтейл.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 186,
+    "name": "Манипулятор генами",
+    "nameEn": "Манипулятор генами",
+    "cost": 3,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Бене Гессерит",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Манимулятор-генами.webp",
+    "isOfficial": false
+  },
+  {
+    "id": 187,
+    "name": "Фамильяр",
+    "nameEn": "Фамильяр",
+    "cost": 1,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Фамильяр.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 188,
+    "name": "Инженер Тлейлаксу",
+    "nameEn": "Инженер Тлейлаксу",
+    "cost": 3,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Гильдия Космогации",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Инженер-Тлейлаксу.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 189,
+    "name": "Мастер лицедел",
+    "nameEn": "Мастер лицедел",
+    "cost": 3,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Мастер-лицедел.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 190,
+    "name": "Близнец 2",
+    "nameEn": "Близнец 2",
+    "cost": 3,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Близнец-2.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 191,
+    "name": "Лаборатория",
+    "nameEn": "Лаборатория",
+    "cost": 5,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Шпион"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Лаборатория.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 192,
+    "name": "Пиявка",
+    "nameEn": "Пиявка",
+    "cost": 1,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Пиявка.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 193,
+    "name": "Пожинатель Тлейлаксу",
+    "nameEn": "Пожинатель Тлейлаксу",
+    "cost": 7,
+    "set": "Тлейлаксу",
+    "factions": [],
+    "cells": [
+      "Другое"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Пожинатель-Тлейлаксу.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 194,
+    "name": "Монополия Гильдии",
+    "nameEn": "Монополия Гильдии",
+    "cost": 3,
+    "set": "Ландсраад",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Пустыня"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Монополия-Гильдии.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 195,
+    "name": "На шаг впереди",
+    "nameEn": "На шаг впереди",
+    "cost": 4,
+    "set": "Ландсраад",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/На-шаг-впереди.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 196,
+    "name": "Наставник",
+    "nameEn": "Наставник",
+    "cost": 3,
+    "set": "Ландсраад",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Наставник_.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 197,
+    "name": "План ментата",
+    "nameEn": "План ментата",
+    "cost": 4,
+    "set": "Ландсраад",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/План-ментата_.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 198,
+    "name": "Политические игры",
+    "nameEn": "Политические игры",
+    "cost": 4,
+    "set": "Ландсраад",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Политические-игры.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 199,
+    "name": "Политические связи",
+    "nameEn": "Политические связи",
+    "cost": 6,
+    "set": "Ландсраад",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Политические-связи.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 200,
+    "name": "Политический заговор",
+    "nameEn": "Политический заговор",
+    "cost": 7,
+    "set": "Ландсраад",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Политический-заговор.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 201,
+    "name": "Правление страхом",
+    "nameEn": "Правление страхом",
+    "cost": 4,
+    "set": "Ландсраад",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Правление-страхом.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 202,
+    "name": "Приём делегации",
+    "nameEn": "Приём делегации",
+    "cost": 5,
+    "set": "Ландсраад",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Приём-делегации.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 203,
+    "name": "Сговор",
+    "nameEn": "Сговор",
+    "cost": 5,
+    "set": "Ландсраад",
+    "factions": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Сговор.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 204,
+    "name": "Совет сестёр",
+    "nameEn": "Совет сестёр",
+    "cost": 2,
+    "set": "Ландсраад",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Совет-сестёр.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 205,
+    "name": "Сотрудничество",
+    "nameEn": "Сотрудничество",
+    "cost": 3,
+    "set": "Ландсраад",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Сотрудничество.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 206,
+    "name": "Военный союз",
+    "nameEn": "Военный союз",
+    "cost": 3,
+    "set": "Ландсраад",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Военный-союз.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 207,
+    "name": "Вероломное оскорбление",
+    "nameEn": "Вероломное оскорбление",
+    "cost": 3,
+    "set": "Ландсраад",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Вероломное-оскорбление.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 208,
+    "name": "Великий дом",
+    "nameEn": "Великий дом",
+    "cost": 5,
+    "set": "Ландсраад",
+    "factions": [],
+    "cells": [
+      "Ландсраад",
+      "Шпион"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Великий-дом.jpg",
+    "isOfficial": false
+  },
+  {
+    "id": 209,
+    "name": "Подготовка пути",
+    "nameEn": "Подготовка пути",
+    "cost": 2,
+    "set": "Восстание",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Подготовка-пути.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 210,
+    "name": "Узурпация",
+    "nameEn": "Узурпация",
+    "cost": 24,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [],
+    "properties": [
+      "Сращивание",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Узурпация.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 211,
+    "name": "Искажённый ментат",
+    "nameEn": "Искажённый ментат",
+    "cost": 24,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Сращивание",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Искажённый-ментат.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 212,
+    "name": "Сшитый ужас",
+    "nameEn": "Сшитый ужас",
+    "cost": 23,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Сращивание",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Сшитый-ужас.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 213,
+    "name": "Соблазнительные феромоны",
+    "nameEn": "Соблазнительные феромоны",
+    "cost": 23,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [
+      "Сращивание",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Соблазнительные-феромоны.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 214,
+    "name": "Питер, гениальный советник",
+    "nameEn": "Питер, гениальный советник",
+    "cost": 23,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Питер-гениальный-советник.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 215,
+    "name": "Неестественные рефлексы",
+    "nameEn": "Неестественные рефлексы",
+    "cost": 23,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Неестественные-рефлексы.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 216,
+    "name": "Научный прорыв",
+    "nameEn": "Научный прорыв",
+    "cost": 23,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Научный-прорыв.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 217,
+    "name": "Надзиратели",
+    "nameEn": "Надзиратели",
+    "cost": 23,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [],
+    "properties": [
+      "Бонус при покупке",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Надзиратели.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 218,
+    "name": "Гхола",
+    "nameEn": "Гхола",
+    "cost": 23,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Сращивание",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Гхола.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 219,
+    "name": "Субъект X-137",
+    "nameEn": "Субъект X-137",
+    "cost": 22,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Субъект-X-137.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 220,
+    "name": "Разведение слигов",
+    "nameEn": "Разведение слигов",
+    "cost": 22,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Сращивание",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Разведение-слигов.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 221,
+    "name": "Лицедел",
+    "nameEn": "Лицедел",
+    "cost": 22,
+    "set": "Бессмертие",
+    "factions": [
+      "Император",
+      "Гильдия Космогации",
+      "Фримены"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Фримены"
+    ],
+    "properties": [
+      "Сращивание",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Лицедел.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 222,
+    "name": "Лазутчик Тлейлаксу",
+    "nameEn": "Лазутчик Тлейлаксу",
+    "cost": 22,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Сращивание",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Лазутчик-Тлейлаксу.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 223,
+    "name": "Кресло-собака",
+    "nameEn": "Кресло-собака",
+    "cost": 22,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Сращивание",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Кресло-собака.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 224,
+    "name": "Имперсонатор Гильдии",
+    "nameEn": "Имперсонатор Гильдии",
+    "cost": 22,
+    "set": "Бессмертие",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации"
+    ],
+    "properties": [
+      "Сращивание",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Имперсонатор-Гильдии.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 225,
+    "name": "Из чана",
+    "nameEn": "Из чана",
+    "cost": 22,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Из-чана.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 226,
+    "name": "Промышленный шпионаж",
+    "nameEn": "Промышленный шпионаж",
+    "cost": 21,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Промышленный-шпионаж.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 227,
+    "name": "Посвящение в лицеделы",
+    "nameEn": "Посвящение в лицеделы",
+    "cost": 21,
+    "set": "Бессмертие",
+    "factions": [
+      "Император",
+      "Гильдия Космогации",
+      "Фримены"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Фримены"
+    ],
+    "properties": [
+      "Сращивание"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Посвящение-в-лицеделы.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 228,
+    "name": "Контаминатор",
+    "nameEn": "Контаминатор",
+    "cost": 21,
+    "set": "Бессмертие",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены"
+    ],
+    "properties": [
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Контаминатор.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 229,
+    "name": "Гены Коррино",
+    "nameEn": "Гены Коррино",
+    "cost": 21,
+    "set": "Бессмертие",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император"
+    ],
+    "properties": [
+      "Бонус при покупке",
+      "Тлейлаксу"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Гены-Коррино.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 230,
+    "name": "Далёкий визит",
+    "nameEn": "Далёкий визит",
+    "cost": 6,
+    "set": "Бессмертие",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Другое"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Далёкий-визит.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 231,
+    "name": "Производство дистикомбов",
+    "nameEn": "Производство дистикомбов",
+    "cost": 5,
+    "set": "Бессмертие",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Производство-дистикомбов.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 232,
+    "name": "Шедаут Мейпс",
+    "nameEn": "Шедаут Мейпс",
+    "cost": 2,
+    "set": "Бессмертие",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Шедаут-Мейпс.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 233,
+    "name": "Лисан Аль-Гаиб",
+    "nameEn": "Лисан Аль-Гаиб",
+    "cost": 4,
+    "set": "Бессмертие",
+    "factions": [
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Лисан-Аль-Гаиб.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 234,
+    "name": "Ключи к могуществу",
+    "nameEn": "Ключи к могуществу",
+    "cost": 5,
+    "set": "Бессмертие",
+    "factions": [
+      "Гильдия Космогации",
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Ключи-к-могуществу.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 235,
+    "name": "Во имя человечества",
+    "nameEn": "Во имя человечества",
+    "cost": 7,
+    "set": "Бессмертие",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Во-имя-человечества.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 236,
+    "name": "Тайная встреча",
+    "nameEn": "Тайная встреча",
+    "cost": 4,
+    "set": "Бессмертие",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Тайная-встреча.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 237,
+    "name": "Запланированное соитие",
+    "nameEn": "Запланированное соитие",
+    "cost": 3,
+    "set": "Бессмертие",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит"
+    ],
+    "properties": [
+      "Сращивание"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Запланированное-соитие.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 238,
+    "name": "Мастер Тлейлаксу",
+    "nameEn": "Мастер Тлейлаксу",
+    "cost": 5,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Мастер-Тлейлаксу.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 239,
+    "name": "Политики тронного зала",
+    "nameEn": "Политики тронного зала",
+    "cost": 4,
+    "set": "Бессмертие",
+    "factions": [
+      "Император",
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Император"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Политики-тронного-зала.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 240,
+    "name": "Умственный запал",
+    "nameEn": "Умственный запал",
+    "cost": 3,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Умственный-запал.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 241,
+    "name": "Демонстрация силы",
+    "nameEn": "Демонстрация силы",
+    "cost": 3,
+    "set": "Бессмертие",
+    "factions": [
+      "Император",
+      "Фримены"
+    ],
+    "cells": [
+      "Другое"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Демонстрация-силы.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 242,
+    "name": "Квартермейстер сардаукар",
+    "nameEn": "Квартермейстер сардаукар",
+    "cost": 2,
+    "set": "Бессмертие",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Квартермейстер-сардаукаров.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 243,
+    "name": "Пересаженные глаза",
+    "nameEn": "Пересаженные глаза",
+    "cost": 5,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Сращивание"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Пересаженные-глаза.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 244,
+    "name": "Торговцы органами",
+    "nameEn": "Торговцы органами",
+    "cost": 3,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Торговцы-органами.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 245,
+    "name": "Оккупация",
+    "nameEn": "Оккупация",
+    "cost": 8,
+    "set": "Бессмертие",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены",
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Оккупация.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 246,
+    "name": "Межзвёздный заговор",
+    "nameEn": "Межзвёздный заговор",
+    "cost": 4,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Сращивание"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Межзвёздный-заговор.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 247,
+    "name": "Имперская церемония",
+    "nameEn": "Имперская церемония",
+    "cost": 6,
+    "set": "Бессмертие",
+    "factions": [
+      "Император",
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Имперская-церемония.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 248,
+    "name": "Срочная отправка",
+    "nameEn": "Срочная отправка",
+    "cost": 1,
+    "set": "Бессмертие",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Срочная-отправка.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 249,
+    "name": "Секционный набор",
+    "nameEn": "Секционный набор",
+    "cost": 2,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Сращивание"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Секционный-набор.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 250,
+    "name": "Продажный контрабандист",
+    "nameEn": "Продажный контрабандист",
+    "cost": 3,
+    "set": "Бессмертие",
+    "factions": [
+      "Гильдия Космогации",
+      "Фримены"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Продажный-контрабандист.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 251,
+    "name": "Чистый лист",
+    "nameEn": "Чистый лист",
+    "cost": 1,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад",
+      "Другое"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Чистый-лист.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 252,
+    "name": "Исследователь Бене Тлейлаксу",
+    "nameEn": "Исследователь Бене Тлейлаксу",
+    "cost": 4,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [
+      "Сращивание"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Исследователь-Бене-Тлейлаксу.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 253,
+    "name": "Лаборатория Бене Тлейлаксу",
+    "nameEn": "Лаборатория Бене Тлейлаксу",
+    "cost": 2,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Лаборатория-Бене-Тлейлаксу.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 254,
+    "name": "Хирургия Тлейлаксу",
+    "nameEn": "Хирургия Тлейлаксу",
+    "cost": 3,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Хирургия-Тлейлаксу.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 255,
+    "name": "Эксперименты",
+    "nameEn": "Эксперименты",
+    "cost": 0,
+    "set": "Бессмертие",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Эксперименты.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 256,
+    "name": "Шаи-Хулуд",
+    "nameEn": "Шаи-Хулуд",
+    "cost": 7,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Шаи-Хулуд.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 257,
+    "name": "Джамис",
+    "nameEn": "Джамис",
+    "cost": 2,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Джамис.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 258,
+    "name": "Колдовской бой",
+    "nameEn": "Колдовской бой",
+    "cost": 3,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Колдовской-бой.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 259,
+    "name": "Сайядина",
+    "nameEn": "Сайядина",
+    "cost": 3,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Сайядина.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 260,
+    "name": "Торговец краденым",
+    "nameEn": "Торговец краденым",
+    "cost": 3,
+    "set": "Расцвет Иксианцев",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Торговец-краденым.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 261,
+    "name": "Иксианский инженер",
+    "nameEn": "Иксианский инженер",
+    "cost": 5,
+    "set": "Расцвет Иксианцев",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Иксианский-инженер.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 262,
+    "name": "Дворцовые интриги",
+    "nameEn": "Дворцовые интриги",
+    "cost": 2,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Дворцовые-интриги.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 263,
+    "name": "Имперский Башар",
+    "nameEn": "Имперский Башар",
+    "cost": 4,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Имперский-Башар.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 264,
+    "name": "Пакт Гильдии и Икса",
+    "nameEn": "Пакт Гильдии и Икса",
+    "cost": 3,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации"
+    ],
+    "properties": [
+      "Балласт"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Пакт-Гильдии-и-Икса.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 265,
+    "name": "Засада в пустыне",
+    "nameEn": "Засада в пустыне",
+    "cost": 3,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Засада-в-пустыне.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 266,
+    "name": "Разрешение на посадку",
+    "nameEn": "Разрешение на посадку",
+    "cost": 4,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Разрешение-на-посадку.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 267,
+    "name": "Торговец Пряностью",
+    "nameEn": "Торговец Пряностью",
+    "cost": 4,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Торговец-Пряностью.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 268,
+    "name": "Имперский штурмовик",
+    "nameEn": "Имперский штурмовик",
+    "cost": 3,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Император"
+    ],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Имперский-штурмовик.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 269,
+    "name": "Провидица",
+    "nameEn": "Провидица",
+    "cost": 3,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Император",
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Император",
+      "Бене Гессерит",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Провидица.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 270,
+    "name": "Приказ о вторжении",
+    "nameEn": "Приказ о вторжении",
+    "cost": 8,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Приказ-о-вторжении.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 271,
+    "name": "Среди теней",
+    "nameEn": "Среди теней",
+    "cost": 2,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Балласт"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Среди-теней.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 272,
+    "name": "Договор об отступлении",
+    "nameEn": "Договор об отступлении",
+    "cost": 4,
+    "set": "Расцвет Иксианцев",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Договор-об-отступлении.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 273,
+    "name": "Присвоение",
+    "nameEn": "Присвоение",
+    "cost": 5,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Присвоение.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 274,
+    "name": "Двойной агент",
+    "nameEn": "Двойной агент",
+    "cost": 5,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Двойной-агент.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 275,
+    "name": "Запрет спутников",
+    "nameEn": "Запрет спутников",
+    "cost": 5,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Гильдия Космогации",
+      "Фримены"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Запрет-спутников.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 276,
+    "name": "Грузовой флот",
+    "nameEn": "Грузовой флот",
+    "cost": 2,
+    "set": "Расцвет Иксианцев",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [
+      "Балласт"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Грузовой-флот.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 277,
+    "name": "Соглашение с Гильдией",
+    "nameEn": "Соглашение с Гильдией",
+    "cost": 6,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации"
+    ],
+    "properties": [
+      "Балласт"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Соглашение-с-Гильдией.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 278,
+    "name": "Безграничные амбиции",
+    "nameEn": "Безграничные амбиции",
+    "cost": 5,
+    "set": "Расцвет Иксианцев",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [
+      "Балласт"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Безграничные-амбиции.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 279,
+    "name": "Контроль над Пряностью",
+    "nameEn": "Контроль над Пряностью",
+    "cost": 0,
+    "set": "Расцвет Иксианцев",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Контроль-над-Пряностью.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 280,
+    "name": "Сеть влияния",
+    "nameEn": "Сеть влияния",
+    "cost": 4,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Сеть-влияния.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 281,
+    "name": "Делегат КООАМ",
+    "nameEn": "Делегат КООАМ",
+    "cost": 1,
+    "set": "Расцвет Иксианцев",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [
+      "Балласт"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Делегат-КООАМ.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 282,
+    "name": "Торговка водой",
+    "nameEn": "Торговка водой",
+    "cost": 1,
+    "set": "Расцвет Иксианцев",
+    "factions": [],
+    "cells": [],
+    "properties": [
+      "Бонус при покупке",
+      "Балласт"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Торговка-водой.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 283,
+    "name": "Охотник за головами",
+    "nameEn": "Охотник за головами",
+    "cost": 1,
+    "set": "Расцвет Иксианцев",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Охотник-за-головами.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 284,
+    "name": "Администратор Гильдии",
+    "nameEn": "Администратор Гильдии",
+    "cost": 4,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Администратор-Гильдии.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 285,
+    "name": "Эсмар Туек",
+    "nameEn": "Эсмар Туек",
+    "cost": 5,
+    "set": "Расцвет Иксианцев",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [
+      "Балласт"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Эсмар-Туек.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 286,
+    "name": "Пряность должна поступать",
+    "nameEn": "Пряность должна поступать",
+    "cost": 9,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Пряность-должна-поступать.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 287,
+    "name": "Дункан, верный клинок",
+    "nameEn": "Дункан, верный клинок",
+    "cost": 5,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Дункан-верный-клинок.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 288,
+    "name": "Джессика с Аракиса",
+    "nameEn": "Джессика с Аракиса",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Джессика-с-Аракиса.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 289,
+    "name": "Федакйкины-диверсанты",
+    "nameEn": "Федакйкины-диверсанты",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Федакйкины-диверсанты.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 290,
+    "name": "Искатель Пряности",
+    "nameEn": "Искатель Пряности",
+    "cost": 2,
+    "set": "Дюна Империя",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Искатель-Пряности.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 291,
+    "name": "Борьба за власть",
+    "nameEn": "Борьба за власть",
+    "cost": 5,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Борьба-за-власть.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 292,
+    "name": "Чани",
+    "nameEn": "Чани",
+    "cost": 5,
+    "set": "Дюна Империя",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Чани.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 293,
+    "name": "Топтер контрабандистов",
+    "nameEn": "Топтер контрабандистов",
+    "cost": 4,
+    "set": "Дюна Империя",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Топтер-контрабандистов.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 294,
+    "name": "Стилгар",
+    "nameEn": "Стилгар",
+    "cost": 5,
+    "set": "Дюна Империя",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Стилгар.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 295,
+    "name": "Сестра Бене Гессерит",
+    "nameEn": "Сестра Бене Гессерит",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Сестра-Бене-Гессерит.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 296,
+    "name": "Контрабанда Пряности",
+    "nameEn": "Контрабанда Пряности",
+    "cost": 2,
+    "set": "Дюна Империя",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Контрабанда-Пряности.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 297,
+    "name": "Имперский лоск",
+    "nameEn": "Имперский лоск",
+    "cost": 6,
+    "set": "Дюна Империя",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Имперский-лоск.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 298,
+    "name": "Доктор Юйэ",
+    "nameEn": "Доктор Юйэ",
+    "cost": 1,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Доктор-Юйэ.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 299,
+    "name": "Человек ли ты?",
+    "nameEn": "Человек ли ты?",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Человек-ли-ты.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 300,
+    "name": "Суфир Хават",
+    "nameEn": "Суфир Хават",
+    "cost": 5,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены",
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Суфир-Хават.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 301,
+    "name": "Смена лояльности",
+    "nameEn": "Смена лояльности",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Смена-лояльности.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 302,
+    "name": "Преподобная мать сиетча",
+    "nameEn": "Преподобная мать сиетча",
+    "cost": 4,
+    "set": "Дюна Империя",
+    "factions": [
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Преподобная-мать-сиетча.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 303,
+    "name": "Имперский шпион",
+    "nameEn": "Имперский шпион",
+    "cost": 2,
+    "set": "Дюна Империя",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Имперский-шпион.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 304,
+    "name": "Заказноие убийство",
+    "nameEn": "Заказноие убийство",
+    "cost": 1,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Заказное-убийство.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 305,
+    "name": "Грузолёт",
+    "nameEn": "Грузолёт",
+    "cost": 5,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Грузолёт.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 306,
+    "name": "Банкиры Гильдии",
+    "nameEn": "Банкиры Гильдии",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Банкиры-Гильдии.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 307,
+    "name": "Управляющий Гильдии",
+    "nameEn": "Управляющий Гильдии",
+    "cost": 2,
+    "set": "Дюна Империя",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Управляющий-Гильдии.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 308,
+    "name": "Директорат КООАМ",
+    "nameEn": "Директорат КООАМ",
+    "cost": 8,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Директорат-КООАМ.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 309,
+    "name": "Квисатц Хадерах",
+    "nameEn": "Квисатц Хадерах",
+    "cost": 8,
+    "set": "Дюна Империя",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Другое"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Квисатц-Хадерах.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 310,
+    "name": "Чужая память",
+    "nameEn": "Чужая память",
+    "cost": 4,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Чужая-память.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 311,
+    "name": "Леди Джессика",
+    "nameEn": "Леди Джессика",
+    "cost": 7,
+    "set": "Дюна Империя",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Бене Гессерит",
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Леди-Джессика.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 312,
+    "name": "Питер де Вриз",
+    "nameEn": "Питер де Вриз",
+    "cost": 5,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Питер-де-Вриз.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 313,
+    "name": "Разведчик",
+    "nameEn": "Разведчик",
+    "cost": 1,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Разведчик.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 314,
+    "name": "Железная хватка",
+    "nameEn": "Железная хватка",
+    "cost": 4,
+    "set": "Дюна Империя",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Железная-хватка.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 315,
+    "name": "Дункан Айдахо",
+    "nameEn": "Дункан Айдахо",
+    "cost": 4,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Дункан-Айдахо.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 316,
+    "name": "Гурни Халлек",
+    "nameEn": "Гурни Халлек",
+    "cost": 6,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Гурни-Халлек.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 317,
+    "name": "Наездники червей",
+    "nameEn": "Наездники червей",
+    "cost": 6,
+    "set": "Дюна Империя",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Наездники-червей.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 318,
+    "name": "Миссионария протектива",
+    "nameEn": "Миссионария протектива",
+    "cost": 1,
+    "set": "Дюна Империя",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Миссионария-протектива.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 319,
+    "name": "Легион сардаукаров",
+    "nameEn": "Легион сардаукаров",
+    "cost": 5,
+    "set": "Дюна Империя",
+    "factions": [
+      "Император"
+    ],
+    "cells": [
+      "Император",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Легион-сардаукаров.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 320,
+    "name": "Крис",
+    "nameEn": "Крис",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Крис.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 321,
+    "name": "Голос",
+    "nameEn": "Голос",
+    "cost": 2,
+    "set": "Дюна Империя",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Голос.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 322,
+    "name": "Вербовщик Арракиса",
+    "nameEn": "Вербовщик Арракиса",
+    "cost": 2,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Вербовщик-Арракиса.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 323,
+    "name": "Гайя-Елена Мохийам",
+    "nameEn": "Гайя-Елена Мохийам",
+    "cost": 6,
+    "set": "Дюна Империя",
+    "factions": [
+      "Император",
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Император",
+      "Бене Гессерит"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Гайя-Елена-Мохийам.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 324,
+    "name": "Лиет Кинес",
+    "nameEn": "Лиет Кинес",
+    "cost": 5,
+    "set": "Дюна Империя",
+    "factions": [
+      "Император",
+      "Фримены"
+    ],
+    "cells": [
+      "Фримены",
+      "Населённый пункт"
+    ],
+    "properties": [
+      "Бонус при покупке"
+    ],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Лиет-Кинес.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 325,
+    "name": "Управление генами",
+    "nameEn": "Управление генами",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Управление-генами.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 326,
+    "name": "Посвящённая Бене Гессерит",
+    "nameEn": "Посвящённая Бене Гессерит",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [
+      "Бене Гессерит"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Посвящённая-Бене-Гессерит.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 327,
+    "name": "Пехота сардаукаров",
+    "nameEn": "Пехота сардаукаров",
+    "cost": 1,
+    "set": "Дюна Империя",
+    "factions": [
+      "Император"
+    ],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/Пехота-сардаукаров.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 328,
+    "name": "Свёрнутое пространство",
+    "nameEn": "Свёрнутое пространство",
+    "cost": 0,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены",
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/44.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 329,
+    "name": "Космический перелёт",
+    "nameEn": "Космический перелёт",
+    "cost": 3,
+    "set": "Дюна Империя",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Гильдия Космогации"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/10.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 330,
+    "name": "Боевой топтер",
+    "nameEn": "Боевой топтер",
+    "cost": 4,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/8.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 331,
+    "name": "Лагерь фрименов",
+    "nameEn": "Лагерь фрименов",
+    "cost": 4,
+    "set": "Дюна Империя",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/7.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 332,
+    "name": "Связные Арракиса",
+    "nameEn": "Связные Арракиса",
+    "cost": 2,
+    "set": "Дюна Империя",
+    "factions": [
+      "Фримены"
+    ],
+    "cells": [
+      "Населённый пункт",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/4.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 333,
+    "name": "Убедительный довод",
+    "nameEn": "Убедительный довод",
+    "cost": 0,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/55.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 334,
+    "name": "Дипломатия",
+    "nameEn": "Дипломатия",
+    "cost": 0,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Император",
+      "Гильдия Космогации",
+      "Бене Гессерит",
+      "Фримены"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/33.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 335,
+    "name": "Дюна &#8212; Планета Пустыни",
+    "nameEn": "Дюна &#8212; Планета Пустыни",
+    "cost": 0,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Пустыня"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/22.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 336,
+    "name": "Разведка",
+    "nameEn": "Разведка",
+    "cost": 0,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Населённый пункт"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/11.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 337,
+    "name": "Посол Гильдии",
+    "nameEn": "Посол Гильдии",
+    "cost": 4,
+    "set": "Дюна Империя",
+    "factions": [
+      "Гильдия Космогации"
+    ],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/5.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 338,
+    "name": "Кинжал",
+    "nameEn": "Кинжал",
+    "cost": 0,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/3.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 339,
+    "name": "Кольцо с печаткой",
+    "nameEn": "Кольцо с печаткой",
+    "cost": 0,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [
+      "Населённый пункт",
+      "Пустыня",
+      "Ландсраад"
+    ],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/2.jpg",
+    "isOfficial": true
+  },
+  {
+    "id": 340,
+    "name": "Поиск союзников",
+    "nameEn": "Поиск союзников",
+    "cost": 0,
+    "set": "Дюна Империя",
+    "factions": [],
+    "cells": [],
+    "properties": [],
+    "imageUrl": "https://dune-imperium.ru/wp-content/uploads/2025/02/1.jpg",
+    "isOfficial": true
+  }
+]

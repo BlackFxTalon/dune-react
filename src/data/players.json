@@ -1,0 +1,422 @@
+[
+    {
+        "id":  1,
+        "nickname":  "ArrakisPlayer1",
+        "gamesPlayed":  22,
+        "places":  {
+                       "first":  2,
+                       "second":  3,
+                       "third":  5,
+                       "fourth":  12
+                   },
+        "winRate":  9.1,
+        "efficiency":  2.13,
+        "mode":  "imperium"
+    },
+    {
+        "id":  2,
+        "nickname":  "ArrakisPlayer2",
+        "gamesPlayed":  24,
+        "places":  {
+                       "first":  3,
+                       "second":  4,
+                       "third":  5,
+                       "fourth":  12
+                   },
+        "winRate":  12.5,
+        "efficiency":  2.09,
+        "mode":  "imperium"
+    },
+    {
+        "id":  3,
+        "nickname":  "ArrakisPlayer3",
+        "gamesPlayed":  26,
+        "places":  {
+                       "first":  3,
+                       "second":  4,
+                       "third":  6,
+                       "fourth":  13
+                   },
+        "winRate":  11.5,
+        "efficiency":  1.96,
+        "mode":  "imperium"
+    },
+    {
+        "id":  4,
+        "nickname":  "ArrakisPlayer4",
+        "gamesPlayed":  28,
+        "places":  {
+                       "first":  4,
+                       "second":  5,
+                       "third":  6,
+                       "fourth":  13
+                   },
+        "winRate":  14.3,
+        "efficiency":  1.92,
+        "mode":  "imperium"
+    },
+    {
+        "id":  5,
+        "nickname":  "ArrakisPlayer5",
+        "gamesPlayed":  30,
+        "places":  {
+                       "first":  3,
+                       "second":  5,
+                       "third":  7,
+                       "fourth":  15
+                   },
+        "winRate":  10,
+        "efficiency":  1.88,
+        "mode":  "imperium"
+    },
+    {
+        "id":  6,
+        "nickname":  "ArrakisPlayer6",
+        "gamesPlayed":  32,
+        "places":  {
+                       "first":  4,
+                       "second":  5,
+                       "third":  7,
+                       "fourth":  16
+                   },
+        "winRate":  12.5,
+        "efficiency":  1.75,
+        "mode":  "imperium"
+    },
+    {
+        "id":  7,
+        "nickname":  "ArrakisPlayer7",
+        "gamesPlayed":  34,
+        "places":  {
+                       "first":  4,
+                       "second":  6,
+                       "third":  8,
+                       "fourth":  16
+                   },
+        "winRate":  11.8,
+        "efficiency":  1.71,
+        "mode":  "imperium"
+    },
+    {
+        "id":  8,
+        "nickname":  "ArrakisPlayer8",
+        "gamesPlayed":  36,
+        "places":  {
+                       "first":  5,
+                       "second":  6,
+                       "third":  8,
+                       "fourth":  17
+                   },
+        "winRate":  13.9,
+        "efficiency":  1.67,
+        "mode":  "imperium"
+    },
+    {
+        "id":  9,
+        "nickname":  "ArrakisPlayer9",
+        "gamesPlayed":  38,
+        "places":  {
+                       "first":  6,
+                       "second":  6,
+                       "third":  9,
+                       "fourth":  17
+                   },
+        "winRate":  15.8,
+        "efficiency":  1.54,
+        "mode":  "imperium"
+    },
+    {
+        "id":  10,
+        "nickname":  "ArrakisPlayer10",
+        "gamesPlayed":  40,
+        "places":  {
+                       "first":  4,
+                       "second":  7,
+                       "third":  9,
+                       "fourth":  20
+                   },
+        "winRate":  10,
+        "efficiency":  1.5,
+        "mode":  "imperium"
+    },
+    {
+        "id":  11,
+        "nickname":  "ArrakisPlayer11",
+        "gamesPlayed":  42,
+        "places":  {
+                       "first":  5,
+                       "second":  7,
+                       "third":  10,
+                       "fourth":  20
+                   },
+        "winRate":  11.9,
+        "efficiency":  1.46,
+        "mode":  "imperium"
+    },
+    {
+        "id":  12,
+        "nickname":  "ArrakisPlayer12",
+        "gamesPlayed":  44,
+        "places":  {
+                       "first":  6,
+                       "second":  7,
+                       "third":  10,
+                       "fourth":  21
+                   },
+        "winRate":  13.6,
+        "efficiency":  1.33,
+        "mode":  "imperium"
+    },
+    {
+        "id":  13,
+        "nickname":  "ArrakisPlayer13",
+        "gamesPlayed":  46,
+        "places":  {
+                       "first":  6,
+                       "second":  8,
+                       "third":  11,
+                       "fourth":  21
+                   },
+        "winRate":  13,
+        "efficiency":  1.29,
+        "mode":  "imperium"
+    },
+    {
+        "id":  14,
+        "nickname":  "ArrakisPlayer14",
+        "gamesPlayed":  48,
+        "places":  {
+                       "first":  7,
+                       "second":  8,
+                       "third":  11,
+                       "fourth":  22
+                   },
+        "winRate":  14.6,
+        "efficiency":  1.25,
+        "mode":  "imperium"
+    },
+    {
+        "id":  15,
+        "nickname":  "ArrakisPlayer15",
+        "gamesPlayed":  50,
+        "places":  {
+                       "first":  6,
+                       "second":  9,
+                       "third":  12,
+                       "fourth":  23
+                   },
+        "winRate":  12,
+        "efficiency":  1.12,
+        "mode":  "imperium"
+    },
+    {
+        "id":  16,
+        "nickname":  "ArrakisPlayer16",
+        "gamesPlayed":  52,
+        "places":  {
+                       "first":  6,
+                       "second":  9,
+                       "third":  12,
+                       "fourth":  25
+                   },
+        "winRate":  11.5,
+        "efficiency":  2.2,
+        "mode":  "uprising"
+    },
+    {
+        "id":  17,
+        "nickname":  "ArrakisPlayer17",
+        "gamesPlayed":  54,
+        "places":  {
+                       "first":  7,
+                       "second":  9,
+                       "third":  12,
+                       "fourth":  26
+                   },
+        "winRate":  13,
+        "efficiency":  2.16,
+        "mode":  "uprising"
+    },
+    {
+        "id":  18,
+        "nickname":  "ArrakisPlayer18",
+        "gamesPlayed":  56,
+        "places":  {
+                       "first":  8,
+                       "second":  10,
+                       "third":  13,
+                       "fourth":  25
+                   },
+        "winRate":  14.3,
+        "efficiency":  2.03,
+        "mode":  "uprising"
+    },
+    {
+        "id":  19,
+        "nickname":  "ArrakisPlayer19",
+        "gamesPlayed":  58,
+        "places":  {
+                       "first":  9,
+                       "second":  10,
+                       "third":  13,
+                       "fourth":  26
+                   },
+        "winRate":  15.5,
+        "efficiency":  1.99,
+        "mode":  "uprising"
+    },
+    {
+        "id":  20,
+        "nickname":  "ArrakisPlayer20",
+        "gamesPlayed":  60,
+        "places":  {
+                       "first":  7,
+                       "second":  10,
+                       "third":  14,
+                       "fourth":  29
+                   },
+        "winRate":  11.7,
+        "efficiency":  1.95,
+        "mode":  "uprising"
+    },
+    {
+        "id":  21,
+        "nickname":  "ArrakisPlayer21",
+        "gamesPlayed":  62,
+        "places":  {
+                       "first":  8,
+                       "second":  11,
+                       "third":  14,
+                       "fourth":  29
+                   },
+        "winRate":  12.9,
+        "efficiency":  1.82,
+        "mode":  "uprising"
+    },
+    {
+        "id":  22,
+        "nickname":  "ArrakisPlayer22",
+        "gamesPlayed":  64,
+        "places":  {
+                       "first":  8,
+                       "second":  11,
+                       "third":  15,
+                       "fourth":  30
+                   },
+        "winRate":  12.5,
+        "efficiency":  1.78,
+        "mode":  "uprising"
+    },
+    {
+        "id":  23,
+        "nickname":  "ArrakisPlayer23",
+        "gamesPlayed":  66,
+        "places":  {
+                       "first":  9,
+                       "second":  11,
+                       "third":  15,
+                       "fourth":  31
+                   },
+        "winRate":  13.6,
+        "efficiency":  1.74,
+        "mode":  "uprising"
+    },
+    {
+        "id":  24,
+        "nickname":  "ArrakisPlayer24",
+        "gamesPlayed":  68,
+        "places":  {
+                       "first":  10,
+                       "second":  12,
+                       "third":  16,
+                       "fourth":  30
+                   },
+        "winRate":  14.7,
+        "efficiency":  1.61,
+        "mode":  "uprising"
+    },
+    {
+        "id":  25,
+        "nickname":  "ArrakisPlayer25",
+        "gamesPlayed":  70,
+        "places":  {
+                       "first":  8,
+                       "second":  12,
+                       "third":  16,
+                       "fourth":  34
+                   },
+        "winRate":  11.4,
+        "efficiency":  1.57,
+        "mode":  "uprising"
+    },
+    {
+        "id":  26,
+        "nickname":  "ArrakisPlayer26",
+        "gamesPlayed":  72,
+        "places":  {
+                       "first":  9,
+                       "second":  12,
+                       "third":  17,
+                       "fourth":  34
+                   },
+        "winRate":  12.5,
+        "efficiency":  1.53,
+        "mode":  "uprising"
+    },
+    {
+        "id":  27,
+        "nickname":  "ArrakisPlayer27",
+        "gamesPlayed":  74,
+        "places":  {
+                       "first":  10,
+                       "second":  13,
+                       "third":  17,
+                       "fourth":  34
+                   },
+        "winRate":  13.5,
+        "efficiency":  1.4,
+        "mode":  "uprising"
+    },
+    {
+        "id":  28,
+        "nickname":  "ArrakisPlayer28",
+        "gamesPlayed":  76,
+        "places":  {
+                       "first":  11,
+                       "second":  13,
+                       "third":  18,
+                       "fourth":  34
+                   },
+        "winRate":  14.5,
+        "efficiency":  1.36,
+        "mode":  "uprising"
+    },
+    {
+        "id":  29,
+        "nickname":  "ArrakisPlayer29",
+        "gamesPlayed":  78,
+        "places":  {
+                       "first":  12,
+                       "second":  14,
+                       "third":  18,
+                       "fourth":  34
+                   },
+        "winRate":  15.4,
+        "efficiency":  1.32,
+        "mode":  "uprising"
+    },
+    {
+        "id":  30,
+        "nickname":  "ArrakisPlayer30",
+        "gamesPlayed":  80,
+        "places":  {
+                       "first":  9,
+                       "second":  14,
+                       "third":  19,
+                       "fourth":  38
+                   },
+        "winRate":  11.2,
+        "efficiency":  1.19,
+        "mode":  "uprising"
+    }
+]

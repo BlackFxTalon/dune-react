@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "slug": "season-3-kickoff",
+    "title": "Старт третьего рейтингового сезона",
+    "excerpt": "Открыта регистрация на новый сезон с обновлённым форматом.",
+    "content": "### Новый сезон\nМы обновили формат турнирной сетки и добавили еженедельные мини-события.\n\n- 6 игровых недель\n- Финальный топ-8\n- Призы от сообщества",
+    "imageUrl": "https://placehold.co/960x420/2a1d0a/f4cf8b?text=Season+3",
+    "date": "2026-02-01",
+    "author": "Редакция Dune Fan",
+    "category": "news"
+  },
+  {
+    "id": 2,
+    "slug": "uprising-meta-overview",
+    "title": "Метагейм Восстания: что доминирует в феврале",
+    "excerpt": "Разбираем лидеров и связки карт, которые чаще всего побеждают.",
+    "content": "### Актуальная мета\nВ этом месяце заметно выросла доля колод с ранним экономическим разгоном и сильным конфликтным финалом.",
+    "imageUrl": "https://placehold.co/960x420/2a1d0a/f4cf8b?text=Meta",
+    "date": "2026-02-05",
+    "author": "Mentat Analytics",
+    "category": "article"
+  },
+  {
+    "id": 3,
+    "slug": "fan-set-echoes-update",
+    "title": "Эхо Арракиса: обновление фанатского сета",
+    "excerpt": "Опубликована вторая версия набора с балансными правками.",
+    "content": "### Что изменилось\nСкорректированы 12 карт, добавлены 2 новых лидера и обновлены иконки свойств.",
+    "imageUrl": "https://placehold.co/960x420/2a1d0a/f4cf8b?text=Echoes+Update",
+    "date": "2026-01-24",
+    "author": "Команда Echoes",
+    "category": "news"
+  },
+  {
+    "id": 4,
+    "slug": "advanced-scouting-guide",
+    "title": "Гайд: продвинутый скатинг по рынку карт",
+    "excerpt": "Как выбирать карты в условиях ограниченной экономики.",
+    "content": "### Скаутинг\nОценивайте не только текущую силу карты, но и её ценность через 2-3 раунда.",
+    "imageUrl": "https://placehold.co/960x420/2a1d0a/f4cf8b?text=Guide",
+    "date": "2026-01-17",
+    "author": "Paul Muad'Dib",
+    "category": "article"
+  },
+  {
+    "id": 5,
+    "slug": "community-cup-results",
+    "title": "Итоги Community Cup",
+    "excerpt": "Подводим итоги крупнейшего онлайн-турнира сообщества.",
+    "content": "### Результаты\nВ турнире приняли участие 64 игрока. Финал завершился со счётом 3:2.",
+    "imageUrl": "https://placehold.co/960x420/2a1d0a/f4cf8b?text=Cup",
+    "date": "2026-01-11",
+    "author": "Tournament Desk",
+    "category": "news"
+  },
+  {
+    "id": 6,
+    "slug": "fremen-economy-deep-dive",
+    "title": "Фримены и экономика пряности: deep dive",
+    "excerpt": "Тактический разбор сильнейших пустынных линий.",
+    "content": "### Deep Dive\nФримены остаются сильнейшими в партиях с высокой плотностью конфликтов.",
+    "imageUrl": "https://placehold.co/960x420/2a1d0a/f4cf8b?text=Fremen",
+    "date": "2025-12-28",
+    "author": "Arrakis Lab",
+    "category": "article"
+  }
+]

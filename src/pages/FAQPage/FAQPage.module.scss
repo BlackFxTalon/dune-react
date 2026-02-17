@@ -1,0 +1,80 @@
+﻿@use '@/styles/variables' as *;
+
+.page {
+  padding-bottom: 3rem;
+}
+
+.list {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.item {
+  overflow: hidden;
+
+  &[open] {
+    .question::after {
+      transform: rotate(225deg);
+      margin-top: 0.35rem;
+    }
+
+    .answer {
+      grid-template-rows: 1fr;
+    }
+  }
+}
+
+.question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  cursor: pointer;
+  color: $color-primary;
+  font-weight: 600;
+  padding: 0.9rem 1rem;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &::after {
+    content: '';
+    width: 0.6rem;
+    height: 0.6rem;
+    border-right: 2px solid $color-primary;
+    border-bottom: 2px solid $color-primary;
+    transform: rotate(45deg);
+    transition: transform 0.28s ease, margin-top 0.28s ease;
+    flex: 0 0 auto;
+    margin-left: 1rem;
+    margin-top: -0.1rem;
+  }
+}
+
+.answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s ease;
+
+  p {
+    overflow: hidden;
+    padding: 0 1rem 1rem;
+    margin: 0;
+    color: $color-text-secondary;
+  }
+}
+
+.errataTitle {
+  margin-top: 2rem;
+  font-family: $font-heading;
+  color: $color-primary;
+}
+
+.highlight {
+  background: rgba(244, 207, 139, 0.28);
+  color: $color-primary-light;
+  border-radius: 0.25rem;
+  padding: 0 0.15rem;
+}

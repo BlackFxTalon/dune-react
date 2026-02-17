@@ -1,0 +1,111 @@
+﻿@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.page {
+  display: grid;
+  gap: 3rem;
+  padding-top: 4rem;
+  padding-bottom: 2rem;
+}
+
+.hero {
+  min-height: min(80vh, 760px);
+  border-bottom: 1px solid $color-border;
+  background:
+    linear-gradient(to right, rgba(26, 18, 6, 0.86), rgba(26, 18, 6, 0.62)),
+    url('/images/backgrounds/dune-hero.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+
+  // Mobile browsers handle fixed backgrounds inconsistently.
+  @media (max-width: 991px), (pointer: coarse) {
+    background-attachment: scroll;
+    min-height: 50dvh;
+  }
+}
+
+.heroInner {
+  padding: 7rem 0 4rem;
+}
+
+.subtitle {
+  margin: 0;
+  color: $color-primary;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0.8rem 0;
+  font-family: $font-heading;
+  font-size: clamp(2.1rem, 8vw, 4.2rem);
+  color: $color-primary-light;
+  text-shadow: 0 0 24px rgba(244, 207, 139, 0.33);
+}
+
+.heroText {
+  max-width: 620px;
+  color: $color-text-primary;
+}
+
+.cta {
+  margin-top: 1rem;
+  display: inline-flex;
+  border: 1px solid $color-primary;
+  color: $color-primary;
+  border-radius: 999px;
+  padding: 0.65rem 1.2rem;
+  @include bordered-link-hover;
+}
+
+.sectionHead {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.moreLink {
+  color: $color-primary;
+}
+
+.newsGrid {
+  display: grid;
+  gap: 1rem;
+
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.popular {
+  @include scroll-reveal;
+}
+
+.visible .popularCard {
+  animation: fadeInUp 0.45s ease both;
+}
+
+.popularGrid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.popularCard {
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #221705;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(244, 207, 139, 0.3);
+  }
+}

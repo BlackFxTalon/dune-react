@@ -1,0 +1,112 @@
+[
+    {
+        "id":  1,
+        "name":  "Граф Хасимир Фенринг",
+        "nameEn":  "Count Hasimir Fenring",
+        "faction":  "Император",
+        "ability":  "Получает бонус Соляриев при интригах",
+        "sigilAbility":  "Сигил даёт дополнительный агентский ход",
+        "set":  "Дюна Империя",
+        "imageUrl":  "https://dune-imperium.ru/wp-content/uploads/2025/12/Граф-Хасимир-Фенринг.jpg",
+        "description":  "Мастер дипломатии и теневых сделок."
+    },
+    {
+        "id":  2,
+        "name":  "Навигатор Йиркун",
+        "nameEn":  "Navigator Jirkun",
+        "faction":  "Гильдия Космогации",
+        "ability":  "Снижает стоимость перемещения",
+        "sigilAbility":  "Позволяет переставить агента оппонента",
+        "set":  "Расцвет Иксианцев",
+        "imageUrl":  "https://dune-imperium.ru/wp-content/uploads/2025/12/Навигатор-Йиркун.jpg",
+        "description":  "Холодный расчёт и идеальная логистика."
+    },
+    {
+        "id":  3,
+        "name":  "Гайа-Елена Мохийам",
+        "nameEn":  "Gaius Helen Mohiam",
+        "faction":  "Бене Гессерит",
+        "ability":  "Генерирует влияние при розыгрыше приказов",
+        "sigilAbility":  "Копирует эффект только что сыгранной карты",
+        "set":  "Бессмертие",
+        "imageUrl":  "https://dune-imperium.ru/wp-content/uploads/2025/12/Гайа-Елена-Мохийам.jpg",
+        "description":  "Манипулирует столом через прогноз и контроль."
+    },
+    {
+        "id":  4,
+        "name":  "Стигар",
+        "nameEn":  "Stilgar",
+        "faction":  "Фримены",
+        "ability":  "Усиливает пустынные ячейки",
+        "sigilAbility":  "Бонус к боевой силе в каждом конфликте",
+        "set":  "Восстание",
+        "imageUrl":  "https://dune-imperium.ru/wp-content/uploads/2025/02/Стилгар.jpg",
+        "description":  "Лидер, раскрывающий мощь пустыни в затяжной игре."
+    },
+    {
+        "id":  5,
+        "name":  "Шаддам IV",
+        "nameEn":  "Shaddam IV",
+        "faction":  "Император",
+        "ability":  "Пассивный доход Соляриев каждый раунд",
+        "sigilAbility":  "Конвертация Соляриев в победные очки",
+        "set":  "Кровные узы",
+        "imageUrl":  "https://dune-imperium.ru/wp-content/uploads/2025/03/Шаддам-Корино-IV.jpg",
+        "description":  "Игровой стиль через экономическое доминирование."
+    },
+    {
+        "id":  6,
+        "name":  "Ирулан",
+        "nameEn":  "Irulan",
+        "faction":  "Бене Гессерит",
+        "ability":  "Ускоряет добор карт",
+        "sigilAbility":  "Дает временный контроль над конфликтом",
+        "set":  "Эхо Арракиса",
+        "imageUrl":  "https://dune-imperium.ru/wp-content/uploads/2025/03/Принцесса-Ирулан.jpg",
+        "description":  "Гибкий темп и точечные комбо-ходы."
+    },
+    {
+        "id":  7,
+        "name":  "Глоссу «Зверь» Раббан",
+        "nameEn":  "Glossu \"Beast\" Rabban",
+        "faction":  "Император",
+        "ability":  "Сильный старт в военных конфликтах",
+        "sigilAbility":  "Двойной бонус от боевых карт",
+        "set":  "Тени Ландсраада",
+        "imageUrl":  "https://dune-imperium.ru/wp-content/uploads/2025/02/Глоссу-‎Зверь-Раббан.jpg",
+        "description":  "Агрессивная стратегия с быстрым давлением."
+    },
+    {
+        "id":  8,
+        "name":  "Лиет Кинес",
+        "nameEn":  "Liet Kynes",
+        "faction":  "Фримены",
+        "ability":  "Превращает пряность в боевую силу",
+        "sigilAbility":  "Разгоняет ресурсную экономику пустыни",
+        "set":  "Дюна Империя",
+        "imageUrl":  "https://dune-imperium.ru/wp-content/uploads/2025/12/Лиет-Кинес.jpg",
+        "description":  "Баланс ресурсов и контроля конфликтов."
+    },
+    {
+        "id":  9,
+        "name":  "Питер де Вриз",
+        "nameEn":  "Piter De Vries",
+        "faction":  "Император",
+        "ability":  "Усиливает интриги и манипуляции",
+        "sigilAbility":  "Позволяет добрать интригу и сразу сыграть",
+        "set":  "Расцвет Иксианцев",
+        "imageUrl":  "https://dune-imperium.ru/wp-content/uploads/2025/12/Питер-Де-Вриз.jpg",
+        "description":  "Опасный лидер для контроля темпа партии."
+    },
+    {
+        "id":  10,
+        "name":  "Суфир Хават",
+        "nameEn":  "Thufir Hawat",
+        "faction":  "Гильдия Космогации",
+        "ability":  "Увеличивает эффективность агентов",
+        "sigilAbility":  "Комбинирует шпионские действия",
+        "set":  "Бессмертие",
+        "imageUrl":  "https://dune-imperium.ru/wp-content/uploads/2025/02/Суфир-Хават.jpg",
+        "description":  "Точечная стратегия с высоким skill ceiling."
+    }
+]

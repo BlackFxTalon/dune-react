@@ -1,0 +1,43 @@
+﻿@use '@/styles/variables' as *;
+
+.card {
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px rgba(244, 207, 139, 0.25);
+  }
+}
+
+.image {
+  aspect-ratio: 16 / 8;
+  width: 100%;
+  object-fit: cover;
+}
+
+.body {
+  padding: 1rem;
+}
+
+.date {
+  color: $color-text-secondary;
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+h3 {
+  margin: 0.5rem 0;
+  font-family: $font-heading;
+}
+
+.excerpt {
+  margin: 0;
+  color: $color-text-secondary;
+}
+
+.link {
+  margin-top: 0.7rem;
+  display: inline-flex;
+  color: $color-primary;
+}

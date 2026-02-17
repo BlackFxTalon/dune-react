@@ -1,0 +1,83 @@
+﻿@use '@/styles/variables' as *;
+
+.page {
+  padding-bottom: 3rem;
+}
+
+.tabs {
+  display: inline-flex;
+  padding: 0.25rem;
+  border: 1px solid $color-border;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+
+  button {
+    border: 0;
+    background: transparent;
+    color: $color-text-secondary;
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+  }
+}
+
+.tabActive {
+  background: rgba(244, 207, 139, 0.18) !important;
+  color: $color-primary !important;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 860px;
+
+  th,
+  td {
+    padding: 0.7rem;
+    border-bottom: 1px solid rgba(244, 207, 139, 0.12);
+    text-align: left;
+  }
+
+  th button {
+    border: 0;
+    background: none;
+    color: $color-primary;
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: rgba(244, 207, 139, 0.08);
+  }
+}
+
+.topRow {
+  background: rgba(244, 207, 139, 0.06);
+}
+
+.stats {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.7rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  > div {
+    padding: 0.8rem;
+  }
+}
+
+.loadMore {
+  margin-top: 1rem;
+  border: 1px solid $color-border;
+  background: rgba(51, 35, 6, 0.8);
+  color: $color-primary;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+}
